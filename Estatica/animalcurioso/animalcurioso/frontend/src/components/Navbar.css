@@ -1,0 +1,105 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  height: 64px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-main);
+  flex-shrink: 0;
+}
+
+.navbar-brand svg { color: var(--terracotta); }
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+  margin-left: 8px;
+}
+
+.navbar-link {
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: all 0.18s;
+}
+
+.navbar-link:hover { color: var(--text-main); background: var(--cream); }
+.navbar-link.active { background: var(--terracotta); color: var(--white); }
+
+.navbar-search {
+  margin-left: auto;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.navbar-search input {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 8px 16px 8px 36px;
+  font-size: 0.85rem;
+  width: 220px;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s;
+}
+
+.navbar-search input:focus { border-color: var(--green); }
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.navbar-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  margin-left: auto;
+  padding: 4px;
+}
+
+@media (max-width: 768px) {
+  .navbar-search { display: none; }
+  .navbar-toggle { display: flex; }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0; right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    padding: 12px 24px 20px;
+    gap: 4px;
+  }
+
+  .navbar-links.open { display: flex; }
+  .navbar-link { width: 100%; }
+}

@@ -1,0 +1,45 @@
+.cat-page-grid { display: flex; flex-direction: column; gap: 16px; max-width: 800px; margin: 0 auto; }
+
+.catpage-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+.catpage-card.open { box-shadow: var(--shadow-lg); }
+
+.catpage-header {
+  display: flex; align-items: center; gap: 20px;
+  width: 100%; padding: 24px 28px;
+  background: none; border: none; text-align: left;
+  cursor: pointer;
+}
+.catpage-header:hover { background: var(--cream); }
+
+.catpage-icon {
+  width: 52px; height: 52px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.catpage-title { flex: 1; }
+.catpage-title h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.catpage-title p { font-size: 0.85rem; color: var(--text-muted); }
+
+.catpage-chevron { color: var(--text-muted); transition: transform 0.2s; flex-shrink: 0; }
+.catpage-chevron.rotated { transform: rotate(90deg); }
+
+.catpage-body { padding: 0 28px 24px; border-top: 1px solid var(--border); padding-top: 20px; }
+
+.animales-label {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+  color: var(--text-muted); margin-bottom: 12px;
+}
+
+.animales-ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+.animales-ul li {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--cream); padding: 6px 14px; border-radius: 50px;
+  font-size: 0.88rem;
+}
+.animalito-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
